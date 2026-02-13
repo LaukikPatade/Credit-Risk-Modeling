@@ -1,0 +1,28 @@
+.DS_Store
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Data
+data/
+src/data/dataset/
+*.csv
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Artifacts
+artifacts/
+mlruns/
+
+# OS/Tooling
+*.log
